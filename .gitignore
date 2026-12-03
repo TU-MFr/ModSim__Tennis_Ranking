@@ -1,0 +1,7 @@
+# Ignore the following files
+*.code-workspace
+
+# Ignore everything inside the following folders
+logs/*
+outputs/*
+saves/*
